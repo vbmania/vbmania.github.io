@@ -20,10 +20,10 @@ permalink: /dupcleaner/same-name-files/
 
 앱은 기기 전체를 훑는 대신 내가 선택한 폴더만 확인합니다. iCloud에만 있는 파일은 내용 비교를 위해 다운로드가 필요할 수 있고, 파일의 복구 가능 여부는 저장 위치에 따라 다릅니다.
 
-저희가 만든 앱입니다. [App Store에서 DupCleaner 보기](https://apps.apple.com/kr/app/id6755908086) · [앱과 지원 안내](/dupcleaner/)
+저희가 만든 앱입니다. [App Store에서 DupCleaner 보기](https://apps.apple.com/app/apple-store/id6755908086?pt=118441485&ct=github-pages-use-cases&mt=8) · [앱과 지원 안내](/dupcleaner/)
 
 ## English: Same file name doesn't mean same file
 
 Three sample files shared the name `brief.txt` and the same size. Our file comparison engine matched only two. If you have copies scattered across folders, pick the folder you want to scan, then review each match and its location before deleting anything. Nothing was deleted in our sample.
 
-[View DupCleaner on the US App Store](https://apps.apple.com/us/app/id6755908086)
+[View DupCleaner on the App Store](https://apps.apple.com/app/apple-store/id6755908086?pt=118441485&ct=github-pages-use-cases&mt=8)

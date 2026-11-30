@@ -16,10 +16,10 @@ permalink: /pilltoday/lock-screen-daily-check/
 
 오늘 약은 하루 한 번의 루틴에 맞춘 기록장입니다. 여러 약이나 복용 회차를 하나씩 관리하는 앱은 아니고, 앱이 보여주는 것도 내가 남긴 기록뿐입니다. 기록이 없다고 실제로 복용하지 않았다는 뜻은 아닙니다.
 
-저희가 만든 앱입니다. [App Store에서 오늘 약 무료 다운로드](https://apps.apple.com/kr/app/id6756168874) · [앱과 지원 안내](/pilltoday/)
+저희가 만든 앱입니다. [App Store에서 오늘 약 무료 다운로드](https://apps.apple.com/app/apple-store/id6756168874?pt=118441485&ct=github-pages-use-cases&mt=8) · [앱과 지원 안내](/pilltoday/)
 
 ## English: Check today's log without opening the app
 
 For a once-a-day routine, log it after you're done, then check the Lock Screen widget later instead of relying on your memory. Logging, reminders and the widget are free. Removing ads is optional. The app shows what you recorded, not whether you actually took a dose.
 
-[Download PillToday on the US App Store](https://apps.apple.com/us/app/id6756168874)
+[Download PillToday on the App Store](https://apps.apple.com/app/apple-store/id6756168874?pt=118441485&ct=github-pages-use-cases&mt=8)
