@@ -8,7 +8,7 @@ permalink: /dupcleaner/
 
 같은 파일을 두 번 내려받으면 이름 뒤에 `(1)`이 붙거나 다른 폴더에 남을 수 있습니다. 검사할 폴더를 고른 뒤 이름이 달라도 내용이 같은 파일을 찾고, 어느 쪽을 남길지 먼저 확인하세요. 사진 보관함에서는 비슷한 사진을 자동으로 지우지 않고, 원본을 비교해 정확히 중복되는 항목을 확인합니다.
 
-[App Store에서 DupCleaner 보기](https://apps.apple.com/kr/app/dupcleaner/id6755908086)
+[App Store에서 DupCleaner 보기](https://apps.apple.com/kr/app/dupcleaner/id6755908086?pt=118441485&ct=github-pages-use-cases&mt=8)
 
 DupCleaner는 iPhone과 iPad에서 선택한 폴더의 중복 파일과 사진 보관함의 중복 사진·동영상을 확인하는 앱입니다. 파일과 사진 정리는 같은 이용권으로 사용할 수 있습니다.
 
@@ -28,7 +28,7 @@ iCloud 원본 확인에는 다운로드가 필요할 수 있습니다. 비교할
 
 ## 다운로드와 도움말
 
-- [App Store에서 DupCleaner 보기](https://apps.apple.com/kr/app/dupcleaner/id6755908086)
+- [App Store에서 DupCleaner 보기](https://apps.apple.com/kr/app/dupcleaner/id6755908086?pt=118441485&ct=github-pages-use-cases&mt=8)
 - [자주 묻는 질문 — 한국어](https://github.com/vbmania/PillToday_Support/blob/main/dupcleaner/support_ko.md)
 - [Support — English](https://github.com/vbmania/PillToday_Support/blob/main/dupcleaner/support_en.md)
 - [개인정보 처리방침 — 한국어](https://github.com/vbmania/PillToday_Support/blob/main/dupcleaner/privacy_policy_ko.md)
@@ -44,4 +44,4 @@ Downloaded the same file under two names? Scan the folders you choose, compare t
 
 DupCleaner helps you review duplicate files in selected folders and exact duplicate photos and videos in your authorized photo library on iPhone and iPad. Review your choices before confirming cleanup. Select or deselect large videos for cleanup while they play. If a video needs to download from iCloud, you can see its progress, cancel, or retry. Photo deletions can sync to other devices using iCloud Photos. File and photo cleanup use the same purchase entitlement.
 
-[View on the App Store](https://apps.apple.com/us/app/dupcleaner/id6755908086) · [Contact support](mailto:contact.aiworkerslab@gmail.com)
+[View on the App Store](https://apps.apple.com/us/app/dupcleaner/id6755908086?pt=118441485&ct=github-pages-use-cases&mt=8) · [Contact support](mailto:contact.aiworkerslab@gmail.com)

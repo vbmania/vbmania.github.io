@@ -10,7 +10,7 @@ permalink: /pilltoday/getting-started/
 
 ## 오늘 기록부터 시작하기
 
-[App Store에서 오늘 약 보기](https://apps.apple.com/kr/app/id6756168874)
+[App Store에서 오늘 약 보기](https://apps.apple.com/kr/app/id6756168874?pt=118441485&ct=github-pages-use-cases&mt=8)
 
 앱을 설치한 뒤 첫 화면에서 오늘의 복용 여부를 기록해 보세요. 완료 또는 건너뜀을 표시할 수 있으며, 오늘 기록한 시각과 최근 일주일의 상태도 확인할 수 있습니다. 알람은 처음부터 설정할 필요 없이, 필요할 때 요일별 시간과 여러 알람, 스누즈를 설정하면 됩니다.
 
@@ -28,6 +28,6 @@ permalink: /pilltoday/getting-started/
 
 한국 App Store 기준 **광고 제거는 1,100원, 한 번 구매하는 선택 항목**입니다. 이전에 구매했다면 ‘구매 복원’으로 다시 적용할 수 있습니다. 가격은 2026년 10월 19일 확인했으며, 결제 전 App Store에 표시되는 금액을 확인해 주세요.
 
-[오늘 약의 기능과 호환 정보 확인하기](https://apps.apple.com/kr/app/id6756168874) · [지원 및 문의](/pilltoday/support/)
+[오늘 약의 기능과 호환 정보 확인하기](https://apps.apple.com/kr/app/id6756168874?pt=118441485&ct=github-pages-use-cases&mt=8) · [지원 및 문의](/pilltoday/support/)
 
 기능과 가격은 현재 공식 App Store 설명을 기준으로 정리했습니다.
