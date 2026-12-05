@@ -19,8 +19,11 @@
     <p>앱은 사용자가 입력한 이름, 반복과 알람 설정, 메모, 링크, 완료 기록을 기기에 저장합니다. 앱의 홈 화면 위젯과 공유 확장도 앱 기능에 필요한 같은 기기 저장소를 사용합니다. 외부 링크를 열면 해당 웹사이트의 개인정보 처리 방식이 적용됩니다.</p>
     <h2>iCloud 동기화</h2>
     <p>iCloud를 사용할 수 있으면 같은 Apple 계정의 기기에 루틴과 완료 기록을 보여 주기 위해 Apple의 비공개 CloudKit 저장소를 사용합니다. 앱 운영자는 이 개인 저장소의 루틴이나 완료 기록에 접근하지 않습니다. iCloud를 사용할 수 없는 상태에서도 기기에서 루틴을 만들고 기록할 수 있습니다.</p>
-    <h2>구입과 분석</h2>
+    <h2>구입</h2>
     <p>Apple이 App Store 결제를 처리합니다. 앱은 이용권을 열고 구입을 복원하는 데 Apple이 제공하는 거래 확인을 사용합니다. 카드 번호를 받지 않습니다. 앱은 광고를 표시하거나 광고 목적의 추적 도구를 사용하지 않습니다.</p>
+    <h2>선택 사항인 사용 통계와 오류 보고서</h2>
+    <p>두 옵션은 기본으로 꺼져 있어요. 설정의 개인정보에서 각각 켜거나 끌 수 있습니다. 사용 통계를 켜면 Google Analytics for Firebase가 앱 실행과 등록·완료 결과 같은 앱 사용 정보, 설치 식별자, 기기와 앱 버전, 대략적인 지역 정보를 처리합니다. 오류 보고서를 켜면 Firebase Crashlytics가 앱이 예기치 않게 종료됐을 때의 호출 기록, 기기와 운영체제 정보, 설치 식별자를 처리합니다. 두 옵션을 함께 켜면 오류 직전의 사용 이벤트가 보고서에 포함될 수 있습니다. 이 정보는 사용하기 어려운 부분을 찾고 오류를 고치는 데 씁니다.</p>
+    <p>루틴 이름, 메모, 링크, 알람 시각과 기록 내용은 사용 통계와 오류 보고서에 포함되지 않습니다. 옵션을 끄면 이후 전송이 중단되고 기기에 대기 중인 해당 자료는 전송하지 않습니다. 이미 전송된 자료의 개인정보 문의는 아래 연락처로 보내 주세요.</p>
     <h2>기록과 문의 관리</h2>
     <p>앱에서 완료 기록을 되돌릴 수 있습니다. 앱을 기기에서 삭제하면 기기에 저장한 앱 데이터도 삭제됩니다. iCloud 데이터와 구입 내역은 Apple 계정에서 관리합니다.</p>
     <p><a href="mailto:contact.aiworkerslab@gmail.com?subject=Just%20a%20Routine%20Privacy">개인정보 문의</a>를 보내면 문의에 포함한 주소와 내용을 답변과 문제 해결에 사용합니다. 지원에 필요한 정보만 보내 주세요.</p>
@@ -32,8 +35,11 @@
       <p>The app stores the routine names, schedules, alarms, notes, links, and completion history you provide. The Home Screen widget and share extension use shared on-device app storage for their features. Sites you open from the app apply their own privacy policies.</p>
       <h3>iCloud sync</h3>
       <p>If iCloud is available, the app uses Apple’s private CloudKit storage to sync routines and completion history to devices on the same Apple Account. The developer does not access the routines or entries in your private iCloud database. You can create and log routines on your device when iCloud is unavailable.</p>
-      <h3>Purchases and analytics</h3>
+      <h3>Purchases</h3>
       <p>Apple processes App Store purchases. The app uses Apple’s transaction verification to unlock and restore purchases. It does not receive card numbers, display ads, or use advertising tracking tools.</p>
+      <h3>Optional usage analytics and crash reports</h3>
+      <p>Both options are off by default and can be changed separately in Settings under Privacy. If you share usage analytics, Google Analytics for Firebase processes app launches and outcomes such as creating or completing a routine, along with an installation identifier, device and app version information, and approximate region. If you send crash reports, Firebase Crashlytics processes technical details such as a stack trace, device and operating system information, and an installation identifier when the app closes unexpectedly. If you enable both options, crash reports may include recent usage events. We use this information to find usability problems and fix errors.</p>
+      <p>Routine names, notes, links, alarm times, and record contents are excluded from usage analytics and crash reports. Turning an option off stops future transmission of that data, including data still waiting on your device. For questions about data already sent, use the privacy contact below.</p>
       <h3>Your records and support requests</h3>
       <p>You can undo completion entries in the app. Deleting the app from a device removes its local app data. Manage iCloud data and purchase history through your Apple Account.</p>
       <p>If you <a href="mailto:contact.aiworkerslab@gmail.com?subject=Just%20a%20Routine%20Privacy">email a privacy question</a>, the developer uses your email address and the information you provide to respond and resolve the request. Share only the information needed for support.</p>
