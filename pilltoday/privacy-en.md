@@ -6,7 +6,7 @@ permalink: /pilltoday/privacy/en/
 
 # PillToday Privacy Policy
 
-Last updated: August 22, 2026
+Last updated: December 10, 2026
 
 ## 1. Information Processed
 
@@ -28,6 +28,12 @@ Where consent is required by law, Google User Messaging Platform presents a priv
 
 PillToday does not request Apple's App Tracking Transparency permission. The developer does not use pill logs for ad personalization or transmit pill logs to Google.
 
+### Optional usage analytics
+
+Share Usage Analytics is off by default in Settings. If you turn it on, Google Analytics for Firebase may process app opens and return visits, sessions, the app version, basic device information, an app-instance identifier, and approximate location derived from the IP address. The developer uses this information to understand how the app is used and improve the experience. Medication information, pill logs, dose times, and reminder settings are excluded from usage analytics.
+
+You can turn sharing off in the same setting. This stops future analytics collection by the app and resets its local analytics data. Google handles any data it has already received under its retention policies. Your choice does not affect pill logging or reminders.
+
 ## 4. Third-Party Services
 
 - [Google Privacy Policy](https://policies.google.com/privacy)
@@ -37,11 +43,11 @@ Retention and processing by these services can vary by service policy, region, l
 
 ## 5. Retention and Deletion
 
-Deleting PillToday removes pill logs and alarm settings stored by the app on the device. Google and Firebase manage diagnostic or advertising data under their own retention policies and legal obligations.
+Deleting PillToday removes pill logs and alarm settings stored by the app on the device. Google and Firebase manage diagnostic, analytics, or advertising data under their own retention policies and legal obligations.
 
 ## 6. Security
 
-Local data is stored in the iOS App Group sandbox. Network traffic to diagnostic and advertising services uses HTTPS.
+Local data is stored in the iOS App Group sandbox. Network traffic to diagnostic, analytics, and advertising services uses HTTPS.
 
 ## 7. Contact
 
